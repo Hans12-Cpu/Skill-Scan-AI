@@ -1,0 +1,30 @@
+{
+  "name": "skillscan-ai-backend",
+  "version": "1.0.0",
+  "description": "Node.js and Express backend for SkillScan AI",
+  "main": "server-lite.js",
+  "scripts": {
+    "start": "node server-lite.js",
+    "dev": "node server-lite.js",
+    "dev:express": "nodemon server.js"
+  },
+  "keywords": [
+    "skillscan",
+    "express",
+    "mongodb",
+    "github-analyzer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

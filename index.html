@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillScan AI</title>
+  <meta name="theme-color" content="#22d3ee">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/assets/icon-192.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark app-nav fixed-top">
+    
+    <div class="container">
+      <a class="navbar-brand fw-bold text-info" href="#home">SkillScan AI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#platform">Platform</a></li>
+          <li class="nav-item"><a class="nav-link" href="#analyzer">Analyzer</a></li>
+          <li class="nav-item"><a class="nav-link" href="#workflow">Workflow</a></li>
+          <li class="nav-item"><a class="nav-link" href="/dashboard">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="/app">App</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-info btn-sm px-3" href="/app">Launch App</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="row align-items-center min-vh-100 g-5">
+          <div class="col-lg-6 text-white">
+            <span class="eyebrow">AI hiring and career intelligence</span>
+            <h1 class="display-3 fw-bold mt-3 mb-4">SkillScan AI</h1>
+            <p class="lead mb-4">
+              A professional career intelligence ecosystem for candidates, recruiters, and bootcamps. Analyze proof-of-work, score readiness, detect gaps, and recommend the next best move.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-info btn-lg px-4" href="#analyzer">Analyze Profile</a>
+              <a class="btn btn-outline-light btn-lg px-4" href="/dashboard">View Dashboard</a>
+              <a class="btn btn-light btn-lg px-4" href="/app">Open App</a>
+            </div>
+            <div class="hero-stats">
+              <div><strong>12+</strong><span>AI modules</span></div>
+              <div><strong>90 sec</strong><span>profile scan</span></div>
+              <div><strong>3 roles</strong><span>career matches</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-panel">
+              <div class="panel-header">
+                <div>
+                  <span class="status-dot"></span>
+                  <span>Live candidate model</span>
+                </div>
+                <span class="badge text-bg-info">Beta</span>
+              </div>
+              <div class="candidate-card">
+                <div class="score-ring">88%</div>
+                <div>
+                  <h2>Candidate Intelligence</h2>
+                  <p>GitHub quality, resume score, job readiness, project depth, fraud signals, and learning path recommendations.</p>
+                </div>
+              </div>
+              <div class="signal-stack">
+                <div><span>Engineering readiness</span><strong>High</strong></div>
+                <div><span>Portfolio proof</span><strong>82%</strong></div>
+                <div><span>Hiring risk</span><strong>Low</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features py-5" id="features">
+      <div class="container py-4">
+        <div class="section-heading text-center mx-auto mb-5">
+          <span class="eyebrow">Startup-ready modules</span>
+          <h2 class="text-white mt-3">One platform for hiring, learning, and career decisions</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+              <i class="bi bi-github"></i>
+              <h3>AI GitHub Analyzer</h3>
+              <p>Reads public profile data and converts it into simple skill, consistency, and readiness signals.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+              <i class="bi bi-file-earmark-person"></i>
+              <h3>Resume Engine</h3>
+              <p>Scores resume strength, detects gaps, and prepares a better candidate summary for recruiters.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+              <i class="bi bi-mic"></i>
+              <h3>Interview Simulator</h3>
+              <p>Prepares role-based questions, feedback, and next-step practice paths for job seekers.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+              <i class="bi bi-kanban"></i>
+              <h3>Project Reviewer</h3>
+              <p>Evaluates portfolio quality, stack depth, deployment readiness, and presentation clarity.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+              <i class="bi bi-compass"></i>
+              <h3>Career Recommendation</h3>
+              <p>Suggests roles, learning tracks, and missing skills based on profile and project signals.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+              <i class="bi bi-shield-check"></i>
+              <h3>Fraud Detection</h3>
+              <p>Flags incomplete, suspicious, or inconsistent profile data for hiring workflow review.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="platform py-5" id="platform">
+      <div class="container py-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-5">
+            <span class="eyebrow">Professional architecture</span>
+            <h2 class="text-white mt-3 mb-3">Built like a real hiring intelligence product</h2>
+            <p class="text-secondary-light">The app is split into frontend experience, API layer, scoring services, data models, and future AI integrations. You can keep improving it into a startup MVP.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="architecture-grid">
+              <div><strong>Frontend</strong><span>Landing, analyzer, dashboard, portfolio builder</span></div>
+              <div><strong>API Layer</strong><span>Express routes, controllers, validation, upload handling</span></div>
+              <div><strong>AI Engine</strong><span>Scoring, recommendations, risk flags, interview prompts</span></div>
+              <div><strong>Database</strong><span>MongoDB candidate profiles and analysis history</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="analyzer py-5" id="analyzer">
+      <div class="container py-4">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-5">
+            <span class="eyebrow">Live backend connection</span>
+            <h2 class="text-white mt-3 mb-3">Analyze a GitHub profile</h2>
+            <p class="text-secondary-light">
+              Enter a public GitHub username. The frontend calls your Node.js backend, the backend calls GitHub, creates a score, and can store the result in MongoDB.
+            </p>
+          </div>
+          <div class="col-lg-7">
+            <div class="analyzer-box">
+              <label for="github" class="form-label">GitHub username</label>
+              <input id="github" class="form-control form-control-lg mb-3" placeholder="example: torvalds">
+              <label for="linkedin" class="form-label">LinkedIn URL optional</label>
+              <input id="linkedin" class="form-control form-control-lg mb-4" placeholder="https://linkedin.com/in/your-profile">
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label for="targetRole" class="form-label">Target role</label>
+                  <select id="targetRole" class="form-select form-select-lg">
+                    <option>Full Stack Developer</option>
+                    <option>Frontend Developer</option>
+                    <option>Backend Developer</option>
+                    <option>Data Analyst</option>
+                    <option>AI Engineer</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="experience" class="form-label">Experience</label>
+                  <select id="experience" class="form-select form-select-lg">
+                    <option>Fresher</option>
+                    <option>0-1 year</option>
+                    <option>1-3 years</option>
+                    <option>3+ years</option>
+                  </select>
+                </div>
+              </div>
+              <button class="btn btn-info btn-lg w-100" type="button" onclick="analyzeProfile()">Run AI Analysis</button>
+              <div id="result" class="result-box mt-4">
+                <p class="mb-0">Analysis report will appear here.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow py-5" id="workflow">
+      <div class="container py-4">
+        <div class="section-heading text-center mx-auto mb-5">
+          <span class="eyebrow">Industry workflow</span>
+          <h2 class="text-white mt-3">From raw candidate data to recruiter-ready intelligence</h2>
+        </div>
+        <div class="workflow-line">
+          <div><span>01</span><strong>Collect</strong><p>GitHub, resume, coding profile, portfolio, and role target.</p></div>
+          <div><span>02</span><strong>Score</strong><p>Normalize signals into readiness, quality, and risk scores.</p></div>
+          <div><span>03</span><strong>Recommend</strong><p>Generate roles, learning paths, interview focus, and job fit.</p></div>
+          <div><span>04</span><strong>Track</strong><p>Store analytics and compare candidate progress over time.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-wrap justify-content-between gap-3">
+      <span>SkillScan AI</span>
+      <span>Frontend + Node.js backend starter</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

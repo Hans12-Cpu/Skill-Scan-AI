@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #070a12;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard-nav {
+  background: #020617;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dashboard-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  padding: 28px;
+  background:
+    linear-gradient(90deg, rgba(17, 24, 39, 0.94), rgba(14, 165, 233, 0.16)),
+    url("https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1400&q=80") center/cover;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+
+.dashboard-hero p {
+  max-width: 680px;
+  margin: 0;
+  color: #cbd5e1;
+}
+
+.eyebrow {
+  color: #67e8f9;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.card-box,
+.chart-container,
+.insight-box {
+  background: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 28px;
+}
+
+.card-box {
+  text-align: center;
+}
+
+.card-box h2 {
+  color: #67e8f9;
+  font-size: 2.2rem;
+  font-weight: 800;
+}
+
+.card-box p,
+.insight-box p,
+.recent-list {
+  color: #cbd5e1;
+}
+
+.chart-container h2,
+.insight-box h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0;
+}
+
+.panel-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.panel-title span {
+  color: #94a3b8;
+  font-size: 0.86rem;
+}
+
+.recent-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.risk-list,
+.match-list,
+.plan-list {
+  display: grid;
+  gap: 12px;
+}
+
+.risk-list div,
+.match-list div,
+.plan-list div {
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  color: #dbeafe;
+}
+
+.match-list strong,
+.plan-list strong {
+  display: block;
+  color: #67e8f9;
+}
+
+@media (max-width: 767px) {
+  .dashboard-hero,
+  .panel-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
